@@ -5,7 +5,7 @@ def sort_results_with_order_by():
     conn = sqlite3.connect("example.db")
     cursor = conn.cursor()
 
-    # SQL query for Challenge #1
+    # SQL query for Challenge #3
     query = "SELECT name, price, category FROM products ORDER BY price"
 
     cursor.execute(query)
